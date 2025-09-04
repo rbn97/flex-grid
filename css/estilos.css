@@ -1,0 +1,91 @@
+*{
+    margin: 5px;
+}
+.caja-flex{
+    background-color: aquamarine;
+    padding: 7px;
+    border: 5px;
+    border-style: solid;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    height: 200px;
+}
+.caja-flex .caja-hijo{
+    margin: 5px;
+    font-size: 30px;
+    width: 200px;
+}
+img{
+    width: 100%;
+}
+
+
+
+.caja-grid{
+    background-color: aqua;
+    padding: 10px;
+    font-size: 30px;
+    border: 5px;
+    border-style: solid;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+
+.caja-grid .hijo1{
+    background-color: greenyellow;
+    grid-column: 1/4;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.caja-grid .hijo2{
+    background-color: greenyellow;
+    grid-column: 1/2;
+    grid-row: 2/5;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja-grid .hijo3{
+    background-color: greenyellow;
+    grid-column: 2/3;
+    grid-row: 2/4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja-grid .hijo4{
+    background-color: greenyellow;
+    grid-column: 2/4;
+    grid-row: 4/5;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+}
+
+.caja-grid .hijo5{
+    background-color: greenyellow;
+    grid-column: 3/4;
+    grid-row: 2/3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.caja-grid .hijo6{
+    background-color: greenyellow;
+    grid-column: 3/4;
+    grid-row: 3/4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
